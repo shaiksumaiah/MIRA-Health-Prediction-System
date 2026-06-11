@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual Environment
+venv/
+env/
+.env
+.venv/
+
+# Database (do NOT commit patient data)
+*.db
+*.sqlite
+*.sqlite3
+
+# ML Model (large binary - evaluators will train it themselves)
+ml_model/
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Test scripts
+test_api.py
