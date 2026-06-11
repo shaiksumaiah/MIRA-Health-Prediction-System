@@ -125,6 +125,5 @@ This project contains **no API keys, passwords, or sensitive credentials**. The 
 
 ## 📧 Submission
 
-- **GitHub Repo:** *(add your link here)*
-- **Demo Video:** *(add your Google Drive link here)*
-- **Contact:** jobs@gokulinfocare.com
+- **GitHub Repo:** https://github.com/shaiksumaiah/MIRA-Health-Prediction-System.git
+- **Demo Video:** https://drive.google.com/file/d/1I1h3SC83Vb2PEgTU2EnU66ZynbelGUD1/view?usp=sharing
